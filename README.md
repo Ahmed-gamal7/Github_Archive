@@ -1,7 +1,7 @@
 # Github_Archive
 built a ETL pipeline. Downloading a hourly Download hourly files with Python, land the raw JSON, flatten into staging, load a star schema
 
-## extract data from website with api
+## extract data from website with API
 Part A: Download
 
 Download one small old hourly file (the 2015-01-01-12 one) from GH Archive into a data/raw folder.
