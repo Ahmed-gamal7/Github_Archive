@@ -1,1 +1,67 @@
+File already exists, skipping download
+Total number of events in the dataset: 8273
+Bad lines: 0
 
+Events per type: {'WatchEvent': 994, 'PushEvent': 4284, 'CreateEvent': 981, 'PullRequestEvent': 367, 'IssuesEvent': 361, 'CommitCommentEvent': 41, 'GollumEvent': 123, 'IssueCommentEvent': 574, 'DeleteEvent': 156, 'MemberEvent': 17, 'ForkEvent': 285, 'PullRequestReviewCommentEvent': 50, 'ReleaseEvent': 30, 'PublicEvent': 10}
+
+Top-level keys: {'repo', 'type', 'payload', 'org', 'id', 'created_at', 'actor', 'public'}
+
+Payload keys by event type:
+WatchEvent {'action'}
+PushEvent {'ref', 'size', 'head', 'push_id', 'distinct_size', 'before', 'commits'}
+CreateEvent {'ref', 'master_branch', 'description', 'pusher_type', 'ref_type'}
+PullRequestEvent {'action', 'pull_request', 'number'}
+IssuesEvent {'action', 'issue'}
+CommitCommentEvent {'comment'}
+GollumEvent {'pages'}
+IssueCommentEvent {'action', 'comment', 'issue'}
+DeleteEvent {'ref_type', 'ref', 'pusher_type'}
+MemberEvent {'member', 'action'}
+ForkEvent {'forkee'}
+PullRequestReviewCommentEvent {'action', 'pull_request', 'comment'}
+ReleaseEvent {'action', 'release'}
+PublicEvent set()
+
+Sample events:
+{
+  "id": "2489582589",
+  "type": "WatchEvent",
+  "actor": {
+    "id": 1780538,
+    "login": "kevinvanhove",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/kevinvanhove",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1780538?"
+  },
+  "repo": {
+    "id": 28624016,
+    "name": "kevinvanhove/cssobjects",
+    "url": "https://api.github.com/repos/kevinvanhove/cssobjects"
+  },
+  "payload": {
+    "action": "started"
+  },
+  "public": true,
+  "created_at": "2015-01-01T12:00:01Z"
+}
+{
+  "id": "2489582590",
+  "type": "WatchEvent",
+  "actor": {
+    "id": 678465,
+    "login": "remidewitte",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/remidewitte",
+    "avatar_url": "https://avatars.githubusercontent.com/u/678465?"
+  },
+  "repo": {
+    "id": 20787122,
+    "name": "begriffs/postgrest",
+    "url": "https://api.github.com/repos/begriffs/postgrest"
+  },
+  "payload": {
+    "action": "started"
+  },
+  "public": true,
+  "created_at": "2015-01-01T12:00:01Z"
+}
